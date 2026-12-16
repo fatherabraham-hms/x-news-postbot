@@ -1,0 +1,167 @@
+[
+  {
+    "text": "Trump administration agrees to fund beleaguered consumer.",
+    "url": "https://www.reuters.com/world/us/under-court-order-trump-administration-agrees-fund-beleaguered-consumer-2026-01-09/",
+    "image_path": "./media/bank-diag.png"
+  },
+  {
+    "text": "CFPB agrees to pay $100M to harmed consumers in Synapse Bank collapse.",
+    "url": "https://www.consumerfinance.gov/enforcement/payments-harmed-consumers/civil-penalty-fund/",
+    "image_path": "./media/money-hand.png"
+  },
+  {
+    "text": "Synapse Bankruptcy Trustee: $85M of Customer Savings Is Missing.",
+    "url": "https://www.cnbc.com/2024/06/07/synapse-bankruptcy-trustee-85-million-of-customer-savings-is-missing.html",
+    "image_path": "./media/money-jar.png"
+  },
+  {
+    "text": "Evolve Bank Struggles: Missing Customer Funds, Lost Clients.",
+    "url": "https://www.wsj.com/finance/banking/evolve-bank-struggles-missing-customer-funds-lost-clients-1d531fd3",
+    "image_path": "./media/bank-diag.png"
+  },
+  {
+    "text": "Synapse Executive Alerted Accountants Before $100 Million Missing Funds Scandal.",
+    "url": "https://www.wsj.com/finance/banking/synapse-missing-fund-scandal-grand-jury-investigation-e8afc1a9?st=j9oB5n&reflink=desktopwebshare_permalink",
+    "image_path": "./media/piggy-1.png"
+  },
+  {
+    "text": "Evolve Bank Struggles: Missing Customer Funds, Lost Clients.",
+    "url": "https://abc7chicago.com/post/frozen-funds-high-yield-savings-account-owners-unable-access-deposited-fdic-evolve-bank-popular-app-yotta/15985826/",
+    "image_path": "./media/piggy-2.png"
+  },
+  {
+    "text": "The ugliest divorce in fintech left $200 million in customer money frozen.",
+    "url": "https://fortune.com/2025/03/07/synapse-evolve-mercury-bankruptcy-lawsuits/",
+    "image_path": "./media/street-banks.png"
+  },
+  {
+    "text": "The Bank That Won't Let You Withdraw",
+    "url": "https://www.youtube.com/watch?v=WCBA5ej4UBY",
+    "image_path": "./media/piggy-1.png"
+  },
+  {
+    "text": "CFPB Has Entered the Chat: Is It Too Late?",
+    "url": "https://fintechbusinessweekly.substack.com/p/the-cfpb-has-entered-the-chat-is",
+    "image_path": "./media/piggy-2.png"
+  },
+  {
+    "text": "The Fight for Our Funds: A Movement for Consumer Protection in the age of no accountability.",
+    "url": "https://www.fightforourfunds.org/",
+    "image_path": "./media/street-banks.png"
+  },
+  {
+    "text": "The Synapse Collapse Exposes Why the World Needs Stronger Fintech Regulation Volume 21, Issue 1",
+    "url": "https://www.yalejournal.org/publications/the-synapse-collapse",
+    "image_path": "./media/street-banks.png"
+  },
+  {
+    "text": "Nearly $109 million in deposits held for fintech Yotta’s customers vanished in Synapse collapse, bank says",
+    "url": "https://www.cnbc.com/2024/06/21/synapse-collapse-nearly-109m-in-yotta-customer-deposits-vanish.html",
+    "image_path": "./media/piggy-1.png"
+  },
+  {
+    "text": "Fintech Fight Leads to Hundreds of Thousands of Frozen Accounts",
+    "url": "https://prospect.org/2024/05/23/2024-05-23-fintech-fight-frozen-bank-accounts-synapse/",
+    "image_path": "./media/piggy-2.png"
+  },
+  {
+    "text": "Treasury Foresaw the Synapse Collapse Two Years Ago",
+    "url": "https://prospect.org/2024/06/19/2024-06-19-treasury-foresaw-synapse-collapse/",
+    "image_path": "./media/bank-diag.png"
+  },
+  {
+    "text": "US regulator proposes stronger bank-fintech recordkeeping after Synapse fallout",
+    "url": "https://www.reuters.com/business/finance/us-regulator-propose-strengthened-rules-banks-working-with-fintechs-2024-09-17/",
+    "image_path": "./media/bank-diag.png"
+  },
+  {
+    "text": "Fed penalizes Evolve Bank over fintech partnership risk controls",
+    "url": "https://www.reuters.com/business/finance/fed-penalizes-evolve-bank-failing-manage-fintech-partnership-risk-2024-06-14/",
+    "image_path": "./media/bank-diag.png"
+  },
+  {
+    "text": "Synapse trustee identifies major gap in frozen customer funds",
+    "url": "https://www.bankingdive.com/news/synapse-85-million-shortfall-partner-banks-mcwilliams/718796",
+    "image_path": "./media/money-jar.png"
+  },
+  {
+    "text": "Yotta says 85,000 customers lost account access in Synapse-Evolve dispute",
+    "url": "https://www.bankingdive.com/news/yotta-ceo-85k-customers-lose-access-to-funds-due-to-synapse-evolve-tussle/718101",
+    "image_path": "./media/piggy-2.png"
+  },
+  {
+    "text": "Synapse partner banks sued over alleged fund mismanagement",
+    "url": "https://www.bankingdive.com/news/synapse-partner-banks-evolve-amg-lineage-american-bank-hit-with-lawsuit-over-fund-mismanagement/734219",
+    "image_path": "./media/money-hand.png"
+  },
+  {
+    "text": "Evolve and Lineage face class action tied to Synapse shortfalls",
+    "url": "https://www.bankingdive.com/news/evolve-lineage-bank-face-lawsuit-over-missing-funds/744926",
+    "image_path": "./media/money-hand.png"
+  },
+  {
+    "text": "Evolve says Synapse-related customer fund disbursements to begin",
+    "url": "https://www.bankingdive.com/news/fintech-synapse-funds-disbursed-soon-evolve-bank/730430",
+    "image_path": "./media/money-hand.png"
+  },
+  {
+    "text": "Evolve data breach adds pressure during Synapse reconciliation fallout",
+    "url": "https://www.bankingdive.com/news/evolve-bank-hack-dark-web-customer-data-fed-order-synapse-partnership-mcwilliams/719989",
+    "image_path": "./media/street-banks.png"
+  },
+  {
+    "text": "TabaPay calls off Synapse acquisition amid Evolve funding dispute",
+    "url": "https://www.bankingdive.com/news/tabapay-calls-off-its-planned-acquisition-of-synapse-mercury-evolve-bank-and-trust/715750",
+    "image_path": "./media/bank-diag.png"
+  },
+  {
+    "text": "Fed hits Synapse partner Evolve with cease-and-desist order",
+    "url": "https://www.americanbanker.com/news/fed-hits-synapse-partner-evolve-bank-with-cease-and-desist-order",
+    "image_path": "./media/bank-diag.png"
+  },
+  {
+    "text": "Bankruptcy court orders Evolve examination in Synapse case",
+    "url": "https://www.americanbanker.com/news/synapse-bankruptcy-court-orders-evolve-bank-examination",
+    "image_path": "./media/money-jar.png"
+  },
+  {
+    "text": "Evolve responds to Yotta lawsuit in wider Synapse dispute",
+    "url": "https://www.americanbanker.com/news/synapse-saga-evolve-bank-answers-yotta-lawsuit",
+    "image_path": "./media/piggy-1.png"
+  },
+  {
+    "text": "Banks move closer to releasing Synapse-stranded customer deposits",
+    "url": "https://www.cnbc.com/2024/07/11/synapse-banks-get-closer-to-releasing-deposits.html",
+    "image_path": "./media/money-jar.png"
+  },
+  {
+    "text": "Synapse fallout exposes limits of perceived FDIC safety in fintech apps",
+    "url": "https://www.cnbc.com/2024/07/02/synapse-fintech-fdic-false-promise.html",
+    "image_path": "./media/piggy-2.png"
+  },
+  {
+    "text": "Synapse bankruptcy leaves many consumers with unrecovered savings",
+    "url": "https://www.cnbc.com/2024/11/22/synapse-bankruptcy-thousands-of-americans-see-their-savings-vanish.html",
+    "image_path": "./media/street-banks.png"
+  },
+  {
+    "text": "FDIC proposes third-party deposit recordkeeping rule after Synapse collapse",
+    "url": "https://www.fdic.gov/news/press-releases/2024/fdic-proposes-deposit-insurance-recordkeeping-rule-banks-third-party",
+    "image_path": "./media/bank-diag.png"
+  },
+  {
+    "text": "FDIC board remarks on custodial accounts and preventing future Synapse-like failures",
+    "url": "https://www.fdic.gov/news/speeches/2024/notice-proposed-rulemaking-custodial-deposit-accounts-transaction-features-and",
+    "image_path": "./media/bank-diag.png"
+  },
+  {
+    "text": "CFPB action details Synapse recordkeeping failures and consumer harm",
+    "url": "https://www.consumerfinance.gov/enforcement/actions/synapse-financial-technologies-inc",
+    "image_path": "./media/money-hand.png"
+  },
+  {
+    "text": "Evolve publishes 2025 update on Synapse reconciliation efforts",
+    "url": "https://www.getevolved.com/media-release/evolve-update-on-synapse-reconciliation",
+    "image_path": "./media/bank-diag.png"
+  }
+]
